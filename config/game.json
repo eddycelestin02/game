@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "eventName": "Operation: System Breach",
+    "organization": "Gammatech",
+    "tagline": "Gamma Quarterly Activity",
+    "pageTitle": "Operation: System Breach · Gammatech",
+    "pageDescription": "Gamma Quarterly Activity — Can your team breach the system?"
+  },
+  "login": {
+    "title": "OPERATION",
+    "subtitle": "SYSTEM BREACH",
+    "tagline": "Quarterly Challenge · Gamma",
+    "agentIdLabel": "Agent Identification",
+    "agentIdDescription": "Enter your team access code to accept the mission briefing.",
+    "accessCodeLabel": "Team Access Code",
+    "accessCodePlaceholder": "e.g. ALPHA-739",
+    "submitButton": "Initiate Mission",
+    "submitLoading": "Authenticating…",
+    "errorDefault": "Access denied.",
+    "errorConnection": "Connection lost. Please try again.",
+    "footer": "· Powered by GammaTech ·"
+  },
+  "play": {
+    "stageIcons": ["🧩", "🔤", "🔗", "⚗️", "🏁"],
+    "stageNames": ["Riddle", "Jumble", "Chain", "Elements", "Final Hunt"],
+    "loadingText": "LOADING MISSION…",
+    "classifiedLabel": "CLASSIFIED",
+    "finalStageLabel": "🏁 Final Hunt",
+    "missionIntelLabel": "Mission Intel",
+    "answerPlaceholderDefault": "Transmit your answer…",
+    "answerPlaceholderFinal": "Enter override sequence…",
+    "submitDecrypting": "Decrypting…",
+    "submitDefault": "Transmit Answer",
+    "submitFinal": "Execute Override",
+    "feedbackSuccess": "✅ Access Granted — Loading next stage…",
+    "feedbackErrorCooldown": "Access Denied — retry in {n}s",
+    "feedbackErrorRetry": "Retry in {n}s",
+    "feedbackConnectionError": "Connection lost. Please try again.",
+    "footer": "Gammatech · Operation System Breach"
+  },
+  "complete": {
+    "title1": "MISSION",
+    "title2": "ACCOMPLISHED",
+    "subtitle": "System Breached · Time Recorded",
+    "trophy": "🏆",
+    "completionTimeLabel": "Completion Time",
+    "congratsMessage": "🎉 Outstanding work, Gammatech agent! Your team has successfully breached the system. The results are now on the leaderboard.",
+    "footer": "Gamma · Quarterly Activity"
+  },
+  "adminLogin": {
+    "orgName": "Gammatech",
+    "centerTitle": "Operations Center",
+    "accessRestriction": "Authorized Personnel Only",
+    "clearanceBadge": "Top Secret",
+    "usernameLabel": "Agent ID",
+    "passwordLabel": "Security Key",
+    "usernamePlaceholder": "Enter username",
+    "passwordPlaceholder": "Enter password",
+    "submitButton": "Request Access",
+    "submitLoading": "Authenticating…",
+    "errorDefault": "Authentication failed.",
+    "errorConnection": "Connection lost. Please try again.",
+    "footer": "Gammatech Operations Center · Secure Access"
+  },
+  "admin": {
+    "centerTitle": "Operations Center",
+    "orgTagline": "Gammatech · System Breach",
+    "displayViewLink": "📺 Display View",
+    "signOutButton": "Sign out",
+    "loadingText": "LOADING OPERATIONS CENTER…",
+    "stats": {
+      "active": "Teams Active",
+      "completed": "Completed",
+      "total": "Total Teams"
+    },
+    "timer": {
+      "title": "Mission Timer",
+      "presets": [15, 30, 45, 60],
+      "durationLabel": "Duration:",
+      "setButton": "Set",
+      "status": {
+        "live": "LIVE",
+        "paused": "PAUSED",
+        "ready": "READY"
+      },
+      "controls": {
+        "start": "▶ Start",
+        "pause": "⏸ Pause",
+        "resume": "▶ Resume",
+        "reset": "↺ Reset",
+        "end": "⏹ End"
+      }
+    },
+    "audio": {
+      "title": "Audio Control",
+      "bgLabel": "Background Music"
+    },
+    "teamProgress": {
+      "title": "Team Progress"
+    },
+    "leaderboard": {
+      "title": "Leaderboard"
+    },
+    "liveFeed": {
+      "title": "Live Feed",
+      "empty": "// Awaiting activity…"
+    },
+    "fullStatus": {
+      "title": "Full Status",
+      "headers": ["Team", "Status", "Stage", "Progress", "Wrong Ans.", "Time"]
+    },
+    "statusLabels": {
+      "NOT_STARTED": "Standby",
+      "IN_PROGRESS": "Active",
+      "COMPLETED": "Completed",
+      "TIME_UP": "Time Up"
+    }
+  },
+  "display": {
+    "orgName": "GAMMATECH OPERATIONS",
+    "missionName": "OPERATION: SYSTEM BREACH · LIVE",
+    "breachedSuffix": "breached",
+    "backLink": "← Dashboard",
+    "teamStatusLabel": "Team Status",
+    "liveFeedLabel": "LIVE FEED",
+    "loadingText": "CONNECTING…",
+    "timerLabels": {
+      "live": "● LIVE",
+      "ended": "■ ENDED",
+      "paused": "⏸ PAUSED",
+      "realTime": "Real Time"
+    },
+    "teamRow": {
+      "timeUpText": "Time Up",
+      "standbyText": "Standby"
+    }
+  }
+}

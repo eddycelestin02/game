@@ -1,0 +1,61 @@
+team_id,stage,step,type,clue_text,answer,hint,cooldown_sec
+ALPHA,1,1,riddle,The more you take the more you leave behind. What am I?,footsteps,Think about what you leave with every step,10
+ALPHA,2,1,jumble,TPEMOCUR,computer,8 letters,10
+ALPHA,2,2,jumble,NITMEGE,meeting,7 letters,10
+ALPHA,2,3,jumble,TNEEPRSAITONR,presentation,12 letters,10
+ALPHA,2,4,jumble,ECFERENOCN,conference,10 letters,10
+ALPHA,2,5,jumble,NOTIAICFFNO,notification,12 letters,10
+ALPHA,2,6,jumble,UDOCEMTN,document,8 letters,10
+ALPHA,3,1,chain,COFFEE ___,cup,c _ _,10
+ALPHA,3,2,chain,CUP ___,cake,c _ _ _,10
+ALPHA,3,3,chain,CAKE ___,box,b _ _,10
+ALPHA,3,4,chain,BOX ___,file,f _ _ _,10
+ALPHA,3,5,chain,FILE ___,cabinet,c _ _ _ _ _ _,10
+ALPHA,3,6,code,You reached CABINET! Find the hidden number code inside the filing cabinet in the office.,1234,Look inside or under the filing cabinet,10
+ALPHA,4,1,element,Add the atomic numbers: Iron (strong metal used in buildings) + Oxygen (gas we breathe),34,Iron = 26 | Oxygen = 8,10
+ALPHA,5,1,placeholder,Meeting Room Hunt: Solve the riddles to find each meeting room. Collect the letter from the sticky note inside each room. Arrange all letters using A=1 B=2 C=3 to form the final code and enter it below.,gammacode,Final code from the meeting room letters,10
+BRAVO,1,1,riddle,The more you take the more you leave behind. What am I?,footsteps,Think about what you leave with every step,10
+BRAVO,2,1,jumble,TPEMOCUR,computer,8 letters,10
+BRAVO,2,2,jumble,NITMEGE,meeting,7 letters,10
+BRAVO,2,3,jumble,TNEEPRSAITONR,presentation,12 letters,10
+BRAVO,2,4,jumble,ECFERENOCN,conference,10 letters,10
+BRAVO,2,5,jumble,NOTIAICFFNO,notification,12 letters,10
+BRAVO,2,6,jumble,UDOCEMTN,document,8 letters,10
+BRAVO,3,1,chain,COFFEE ___,cup,c _ _,10
+BRAVO,3,2,chain,CUP ___,cake,c _ _ _,10
+BRAVO,3,3,chain,CAKE ___,box,b _ _,10
+BRAVO,3,4,chain,BOX ___,file,f _ _ _,10
+BRAVO,3,5,chain,FILE ___,cabinet,c _ _ _ _ _ _,10
+BRAVO,3,6,code,You reached CABINET! Find the hidden number code inside the filing cabinet in the office.,1234,Look inside or under the filing cabinet,10
+BRAVO,4,1,element,Add the atomic numbers: Copper (metal used in electrical wires) + Oxygen (gas we breathe),37,Copper = 29 | Oxygen = 8,10
+BRAVO,5,1,placeholder,Meeting Room Hunt: Solve the riddles to find each meeting room. Collect the letter from the sticky note inside each room. Arrange all letters using A=1 B=2 C=3 to form the final code and enter it below.,gammacode,Final code from the meeting room letters,10
+CHARLIE,1,1,riddle,The more you take the more you leave behind. What am I?,footsteps,Think about what you leave with every step,10
+CHARLIE,2,1,jumble,TPEMOCUR,computer,8 letters,10
+CHARLIE,2,2,jumble,NITMEGE,meeting,7 letters,10
+CHARLIE,2,3,jumble,TNEEPRSAITONR,presentation,12 letters,10
+CHARLIE,2,4,jumble,ECFERENOCN,conference,10 letters,10
+CHARLIE,2,5,jumble,NOTIAICFFNO,notification,12 letters,10
+CHARLIE,2,6,jumble,UDOCEMTN,document,8 letters,10
+CHARLIE,3,1,chain,APPLE ___,juice,j _ _ _ _,10
+CHARLIE,3,2,chain,JUICE ___,bottle,b _ _ _ _ _,10
+CHARLIE,3,3,chain,BOTTLE ___,cap,c _ _,10
+CHARLIE,3,4,chain,CAP ___,lock,l _ _ _,10
+CHARLIE,3,5,chain,LOCK ___,screen,s _ _ _ _ _,10
+CHARLIE,3,6,code,You reached SCREEN! Find the code displayed on a screen somewhere in the office.,1234,Look for a screen displaying a code,10
+CHARLIE,4,1,element,Add the atomic numbers: Carbon (found in pencils and steel) + Oxygen (gas we breathe),14,Carbon = 6 | Oxygen = 8,10
+CHARLIE,5,1,placeholder,Meeting Room Hunt: Solve the riddles to find each meeting room. Collect the letter from the sticky note inside each room. Arrange all letters using A=1 B=2 C=3 to form the final code and enter it below.,gammacode,Final code from the meeting room letters,10
+DELTA,1,1,riddle,The more you take the more you leave behind. What am I?,footsteps,Think about what you leave with every step,10
+DELTA,2,1,jumble,TPEMOCUR,computer,8 letters,10
+DELTA,2,2,jumble,NITMEGE,meeting,7 letters,10
+DELTA,2,3,jumble,TNEEPRSAITONR,presentation,12 letters,10
+DELTA,2,4,jumble,ECFERENOCN,conference,10 letters,10
+DELTA,2,5,jumble,NOTIAICFFNO,notification,12 letters,10
+DELTA,2,6,jumble,UDOCEMTN,document,8 letters,10
+DELTA,3,1,chain,APPLE ___,juice,j _ _ _ _,10
+DELTA,3,2,chain,JUICE ___,bottle,b _ _ _ _ _,10
+DELTA,3,3,chain,BOTTLE ___,cap,c _ _,10
+DELTA,3,4,chain,CAP ___,lock,l _ _ _,10
+DELTA,3,5,chain,LOCK ___,screen,s _ _ _ _ _,10
+DELTA,3,6,code,You reached SCREEN! Find the code displayed on a screen somewhere in the office.,1234,Look for a screen displaying a code,10
+DELTA,4,1,element,Add the atomic numbers: Helium (gas that makes balloons float) + Silver (shiny jewelry metal),49,Helium = 2 | Silver = 47,10
+DELTA,5,1,placeholder,Meeting Room Hunt: Solve the riddles to find each meeting room. Collect the letter from the sticky note inside each room. Arrange all letters using A=1 B=2 C=3 to form the final code and enter it below.,gammacode,Final code from the meeting room letters,10

@@ -1,0 +1,6 @@
+team_id,team_name,login_code,final_code,team_color,admin_username,admin_password
+ADMIN,Admin Dashboard,,,#6366f1,admin,GammaBreach1
+ALPHA,Team Alpha,ALPHA-739,gammacode,#2563eb,,
+BRAVO,Team Bravo,BRAVO-182,gammacode,#16a34a,,
+CHARLIE,Team Charlie,CHARLIE-556,gammacode,#eab308,,
+DELTA,Team Delta,DELTA-901,gammacode,#dc2626,,

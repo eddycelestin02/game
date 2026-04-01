@@ -1,0 +1,10 @@
+Replace the placeholder files below with real audio files (MP3 format):
+
+music/
+  background.mp3  — looping background music during the game
+
+sfx/
+  correct.mp3     — played when a team answers correctly
+  wrong.mp3       — played when a team answers incorrectly
+  finish.mp3      — played when a team completes the game
+  alert.mp3       — played when the main timer ends

@@ -1,26 +1,303 @@
 @import "tailwindcss";
 
+/* ── Design tokens ─────────────────────────────────────────────────────────── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Core Brand Colors */
+  --gamma-blue:   #3b82f6;
+  --gamma-purple: #a855f7;
+  --gamma-amber:  #f59e0b;
+  --gamma-pink:   #ec4899;
+  --gamma-indigo: #6366f1;
+  --gamma-cyan:   #006e81;
+
+  /* RGB versions for opacity control */
+  --rgb-blue:     59, 130, 246;
+  --rgb-purple:   168, 85, 247;
+  --rgb-amber:    245, 158, 11;
+  --rgb-pink:     236, 72, 153;
+  --rgb-indigo:   99, 102, 241;
+  --rgb-cyan:     6, 182, 212;
+
+  /* Surfaces */
+  --gamma-bg-raw:  8, 12, 20;
+  --gamma-bg:      rgba(var(--gamma-bg-raw), 0.4);
+  --gamma-surface: rgba(15, 22, 40, 0.85);
+  --gamma-border:  rgba(var(--rgb-blue), 0.2);
+  --gamma-glow:    rgba(var(--rgb-purple), 0.35);
+
+  --team-color:     var(--gamma-blue);
+  --team-color-rgb: var(--rgb-blue);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.light {
+  /* Darkened brand colors to ensure white text is legible */
+  --gamma-blue:   #1d4ed8; /* Strong Blue */
+  --gamma-purple: #7e22ce; /* Deep Purple */
+  --gamma-amber:  #b45309; /* Dark Amber/Burnt Orange */
+  --gamma-pink:   #be185d; /* Deep Pink */
+  --gamma-indigo: #4338ca; /* Dark Indigo */
+  --gamma-cyan:   #0e7490; /* Dark Teal/Cyan */
+
+  /* Updated RGB values to match the darkened HEX codes */
+  --rgb-blue:     29, 78, 216;
+  --rgb-purple:   126, 34, 206;
+  --rgb-amber:    180, 83, 9;
+  --rgb-pink:     190, 24, 93;
+  --rgb-indigo:   67, 56, 202;
+  --rgb-cyan:     14, 116, 144;
+
+  /* Background and Surface logic */
+  --gamma-bg-raw:  241, 245, 249;
+  --gamma-bg:      rgba(var(--gamma-bg-raw), 0.7);
+  
+  /* Adjusted surface color to be dark enough for white text overlay */
+  --gamma-surface: rgba(26, 9, 9, 0.85); 
+  
+  --gamma-border:  rgba(var(--rgb-blue), 0.15);
+  --gamma-glow:    rgba(var(--rgb-purple), 0.2);
+  
+  /* Main text color for the light theme background */
+  --text-main:     #0f172a;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ── Video Background System ────────────────────────────────────────────────── */
+.gamma-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.gamma-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: -2;
 }
+
+/* Overlay used in layout.tsx */
+.gamma-bg {
+  background-color: rgba(var(--gamma-bg-raw), 0.55);
+  background-image:
+    radial-gradient(ellipse at 20% 20%, rgba(var(--rgb-purple), 0.18) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 75%, rgba(var(--rgb-blue), 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 60% 5%,  rgba(var(--rgb-pink), 0.1) 0%, transparent 40%);
+}
+
+.light .gamma-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+  background-color: var(--gamma-bg);
+  background-image:
+    radial-gradient(ellipse at 15% 15%, rgba(var(--rgb-purple), 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 85%, rgba(var(--rgb-blue), 0.08) 0%, transparent 55%),
+    linear-gradient(rgba(var(--rgb-blue), 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(var(--rgb-blue), 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+}
+
+/* ── Cards ───────────────────────────────────────────────────────────────────── */
+.light .gamma-card {
+  background: var(--gamma-surface);
+  border: 1px solid var(--gamma-border);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 0 40px rgba(var(--rgb-blue), 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.light .gamma-card-glow {
+  background: var(--gamma-surface);
+  border: 1px solid var(--gamma-glow);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 0 60px rgba(var(--rgb-purple), 0.15), 0 0 20px rgba(var(--rgb-blue), 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* ── Buttons ─────────────────────────────────────────────────────────────────── */
+.light .gamma-btn {
+  background: linear-gradient(135deg, var(--gamma-purple), var(--gamma-blue));
+  box-shadow: 0 0 24px rgba(var(--rgb-purple), 0.45), 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: box-shadow 0.2s ease, transform 0.15s ease, opacity 0.2s;
+}
+
+.light .gamma-btn:hover:not(:disabled) {
+  box-shadow: 0 0 40px rgba(var(--rgb-purple), 0.65), 0 0 20px rgba(var(--rgb-pink), 0.2), 0 6px 16px rgba(0, 0, 0, 0.4);
+  transform: translateY(-1px);
+}
+
+.light .gamma-btn-outline {
+  background: transparent;
+  border: 1px solid var(--gamma-border);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.light .gamma-btn-outline:hover:not(:disabled) {
+  border-color: rgba(var(--rgb-blue), 0.6);
+  background: rgba(var(--rgb-blue), 0.08);
+}
+
+/* ── Inputs ──────────────────────────────────────────────────────────────────── */
+.light .gamma-input {
+  background: rgba(var(--gamma-bg-raw), 0.9);
+  border: 1px solid rgba(var(--rgb-blue), 0.25);
+  color: #192331;
+  font-family: var(--font-mono), monospace;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.light .gamma-input:focus {
+  outline: none;
+  border-color: rgba(var(--rgb-purple), 0.7);
+  box-shadow: 0 0 0 1px rgba(var(--rgb-purple), 0.3), 0 0 20px rgba(var(--rgb-blue), 0.15);
+}
+
+/* ── Progress & Status ───────────────────────────────────────────────────────── */
+.light .progress-glow {
+  box-shadow: 0 0 10px var(--team-color), 0 0 4px var(--team-color);
+}
+
+.light .status-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+}
+
+/* ── Scanline overlay ────────────────────────────────────────────────────────── */
+.light .scanline::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 3px,
+    rgba(0, 0, 0, 0.08) 3px,
+    rgba(0, 0, 0, 0.08) 4px
+  );
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+/* ── Border glow ─────────────────────────────────────────────────────────────── */
+.light .border-glow {
+  box-shadow: 0 0 0 1px rgba(var(--rgb-purple), 0.3), 0 0 30px rgba(var(--rgb-blue), 0.1);
+}
+
+/* ── Font utilities ─────────────────────────────────────────────────────────── */
+.font-orbitron {
+  font-family: var(--font-orbitron), sans-serif;
+}
+
+.font-mono-gamma {
+  font-family: var(--font-mono), monospace;
+}
+
+/* ── Animations & Effects ────────────────────────────────────────────────────── */
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 20px var(--gamma-glow); }
+  50%       { box-shadow: 0 0 45px var(--gamma-glow), 0 0 80px rgba(var(--rgb-purple), 0.15); }
+}
+.glow-pulse { animation: glowPulse 2.5s ease-in-out infinite; }
+
+@keyframes scanMove {
+  from { transform: translateY(-100%); }
+  to   { transform: translateY(100vh); }
+}
+.scan-beam {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(var(--rgb-purple), 0.45),
+    rgba(var(--rgb-blue), 0.45),
+    rgba(var(--rgb-pink), 0.3),
+    transparent
+  );
+  animation: scanMove 6s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.text-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--gamma-purple),
+    var(--gamma-blue),
+    var(--gamma-amber),
+    var(--gamma-pink),
+    var(--gamma-purple)
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes shimmer {
+  from { background-position: -200% center; }
+  to   { background-position:  200% center; }
+}
+
+.fade-slide-in { animation: fadeSlideIn 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-slide-up { animation: fadeSlideUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  15%       { transform: translateX(-6px); }
+  30%       { transform: translateX(6px); }
+  45%       { transform: translateX(-4px); }
+  60%       { transform: translateX(4px); }
+  75%       { transform: translateX(-2px); }
+  90%       { transform: translateX(2px); }
+}
+.shake { animation: shake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97); }
+
+@keyframes successPop {
+  0%   { transform: scale(0.92); opacity: 0; }
+  60%  { transform: scale(1.04); }
+  100% { transform: scale(1);    opacity: 1; }
+}
+.success-pop { animation: successPop 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+
+@keyframes stepPulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 8px  var(--team-color); }
+  50%       { opacity: 0.6; box-shadow: 0 0 20px var(--team-color); }
+}
+.step-pulse { animation: stepPulse 1.2s ease-in-out infinite; }
+
+@keyframes timerUrgent {
+  0%, 100% { color: #f87171; text-shadow: 0 0 20px rgba(248, 113, 113, 0.7); }
+  50%       { color: #fca5a5; text-shadow: 0 0 40px rgba(248, 113, 113, 0.9); }
+}
+.timer-urgent { animation: timerUrgent 0.8s ease-in-out infinite; }
+
+.light .cursor-blink::after {
+  content: '_';
+  animation: cursorBlink 1s step-end infinite;
+  color: var(--gamma-blue);
+}
+@keyframes cursorBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }

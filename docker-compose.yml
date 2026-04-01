@@ -1,0 +1,29 @@
+services:
+  game:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: checksa:latest
+    container_name: checksa-app
+    restart: unless-stopped
+    # ports:
+    #   - "4026:4026"
+    environment:
+      - NODE_ENV=production
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:4026/api/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    labels:
+      - "traefik.enable=true"
+      # Route logic: Matches the IP and the /game prefix
+      - "traefik.http.routers.game.rule=Host(`77.237.242.27`) && PathPrefix(`/game`)"
+      - "traefik.http.routers.game.entrypoints=web"
+      # Tell Traefik which port the Next.js app is listening on internally
+      - "traefik.http.services.game.loadbalancer.server.port=4026"
+      
+      # MIDDLEWARE: Strips /game so Next.js sees /api/health instead of /game/api/health
+      - "traefik.http.middlewares.game-strip.stripprefix.prefixes=/game"
+      - "traefik.http.routers.game.middlewares=game-strip"
